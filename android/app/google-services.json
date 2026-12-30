@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413989806246",
+    "project_id": "endurprojectuae",
+    "storage_bucket": "endurprojectuae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413989806246:android:3cf97d5d6fa6e77d681467",
+        "android_client_info": {
+          "package_name": "com.example.endur_project_uae"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMj-pCyKUKT-U3E5XVT6FvTGe717VSGGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

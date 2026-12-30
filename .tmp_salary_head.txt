@@ -1,0 +1,12 @@
+﻿import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import '../../../core/theme/app_colors.dart';
+import '../../../core/utils/formatters.dart';
+import '../../../core/widgets/page_header.dart';
+import '../../../core/widgets/section_card.dart';
+import '../../../core/widgets/summary_card.dart';
+import '../../employees/controllers/employee_controller.dart';
+import '../../settings/controllers/settings_controller.dart';
+import '../controllers/salary_controller.dart';
+
+class SalaryView extends GetView<SalaryController> {
